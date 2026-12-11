@@ -11,27 +11,20 @@ Generative visual series exploring data, neural lattices, and agentic systems as
 
 Data refreshes automatically every ~50 seconds. No API keys required.
 
-## Files
-- `index.html` – main page
-- `styles.css` – styling + live panel
-- `script.js` – particles, lightbox + live data engine
-- `images/` – the four artworks
+## Current status
+Core files are in the repo (`index.html`, `styles.css`, `README.md`).
 
-## How to host for free on GitHub Pages
+**Please upload these remaining files** from the zip (use GitHub → Add file → Upload files):
+- `script.js`
+- the entire `images/` folder (4 JPG files)
 
-1. Create a new public repository on GitHub.
-2. Upload all files in this folder.
-3. Go to **Settings → Pages**.
-4. Source: Deploy from a branch → `main` / root.
-5. Your site will be live at `https://YOUR-USERNAME.github.io/REPO-NAME/`
+Then enable GitHub Pages:
+1. Go to **Settings → Pages**
+2. Source: **Deploy from a branch** → `main` / `(root)`
+3. Save
 
-### Updating later
-Just push new images or code changes. GitHub Pages rebuilds automatically.
-
-## Other free hosts
-- Netlify Drop (drag the folder)
-- Vercel
-- Cloudflare Pages
+**Live URL once ready:**
+https://anaclmartins-data.github.io/data-living-architecture/
 
 ## Notes
 - Completely client-side.
